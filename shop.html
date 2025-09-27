@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StyleMate Shop</title>
+    <link rel="stylesheet" href="shop.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">StyleMate</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="about.html">Aboutt</a></li>
+        </ul>
+      </nav>
+      <div class="auth-buttons">
+        <button onclick="window.location.href='login.html'">Login</button>
+      </div>
+    </header>
+
+    <section class="shop-hero">
+      <h1>Shop Your Style</h1>
+      <p>Discover trending outfits for every occasion.</p>
+    </section>
+
+    <section class="filters">
+      <button data-filter="all">All</button>
+      <button data-filter="girls">Girls</button>
+      <button data-filter="boys">Boys</button>
+      <button data-filter="accessories">Accessories</button>
+    </section>
+
+    <section class="categories">
+      <div class="category-grid">
+        <div class="category" id="girls">
+          <div class="category-image girls"></div>
+          <span>Girls</span>
+        </div>
+        <div class="category" id="boys">
+          <div class="category-image boys"></div>
+          <span>Boys</span>
+        </div>
+        <div class="category" id="accessories">
+          <div class="category-image accessories"></div>
+          <span>Accessories</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-container" id="products-container">
+      <!-- Products dynamically injected here -->
+    </section>
+
+
+    <div id="tryon-modal" class="modal hidden">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>AI Virtual Try-On</h2>
+        <input type="file" id="user-photo" accept="image/*" />
+        <div id="preview-container">
+          <p>Preview will appear here...</p>
+          <img id="tryon-result" src="" alt="AI Try-On Result" />
+        </div>
+        <button id="run-tryon">Try On</button>
+      </div>
+    </div>
+    
+
+    <div class="popup hidden" id="login-popup">
+      <div class="popup-content">
+        <span class="close-btn">&times;</span>
+        <h2>Login Required</h2>
+        <input type="text" placeholder="Username" />
+        <input type="password" placeholder="Password" />
+        <button>Login</button>
+      </div>
+    </div>
+
+    <footer>&copy; 2025 StyleMate. All rights reserved.</footer>
+
+    <script src="shop.js"></script>
+  </body>
+</html>

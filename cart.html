@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StyleMate Cart</title>
+    <link rel="stylesheet" href="cart.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">StyleMate</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="cart-wrapper">
+      <h1>Your Cart</h1>
+
+      <div class="cart-container">
+        <div class="cart-items">
+          <!-- Sample Item -->
+          <div class="cart-item">
+            <img src="https://source.unsplash.com/100x120/?tshirt" alt="Item" />
+            <div class="item-details">
+              <h3>Cool T-Shirt</h3>
+              <p>Price: ₹699</p>
+              <div class="quantity-control">
+                <button class="qty-btn">-</button>
+                <input type="number" value="1" min="1" />
+                <button class="qty-btn">+</button>
+              </div>
+              <button class="remove-item">Remove</button>
+            </div>
+          </div>
+          <!-- Add more dynamically from JS/localStorage -->
+        </div>
+
+        <div class="cart-summary">
+          <h2>Price Summary</h2>
+          <div class="summary-line"><span>Subtotal</span><span>₹699</span></div>
+          <div class="summary-line"><span>Shipping</span><span>₹50</span></div>
+          <div class="summary-line total">
+            <span>Total</span><span>₹749</span>
+          </div>
+
+          <input
+            type="text"
+            placeholder="Enter Promo Code"
+            class="promo-code"
+          />
+          <button class="apply-promo">Apply</button>
+
+          <div class="summary-actions">
+            <button class="continue-shopping">← Continue Shopping</button>
+            <a href="checkout.html" class="checkout-btn">Proceed to Checkout</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-text">© 2025 StyleMate. All rights reserved.</div>
+    </footer>
+    <script src="cart.js"></script>
+  </body>
+</html>

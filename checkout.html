@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout - StyleMate</title>
+    <link rel="stylesheet" href="checkout.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">StyleMate</div>
+    </header>
+
+    <section class="checkout-page">
+      <div class="form-section">
+        <h2>Billing Details</h2>
+        <form id="checkout-form">
+          <input type="text" placeholder="Full Name" required />
+          <input type="email" placeholder="Email" required />
+          <input type="tel" placeholder="Phone Number" required />
+          <input type="text" placeholder="Street Address" required />
+          <input type="text" placeholder="City" required />
+          <input type="text" placeholder="State" required />
+          <input type="text" placeholder="ZIP Code" required />
+          <label
+            ><input type="checkbox" checked /> Shipping same as billing</label
+          >
+        </form>
+      </div>
+
+      <div class="summary-section">
+        <h2>Order Summary</h2>
+        <div id="order-items"></div>
+        <div class="total-summary">
+          <p>Subtotal: ₹<span id="subtotal">0</span></p>
+          <p>Shipping: ₹50</p>
+          <p>
+            <strong>Total: ₹<span id="total">0</span></strong>
+          </p>
+        </div>
+        <button id="place-order">Place Order</button>
+      </div>
+    </section>
+
+    <script src="checkout.js"></script>
+  </body>
+</html>

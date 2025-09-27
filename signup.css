@@ -1,0 +1,97 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: black;
+  color: white;
+  animation: blinkBackground 25s infinite;
+}
+
+@keyframes blinkBackground {
+  0% {
+    background-color: #7a2948;
+  }
+  25% {
+    background-color: #17515d;
+  }
+  50% {
+    background-color: #2a3b47;
+  }
+  75% {
+    background-color: #607a3f;
+  }
+  100% {
+    background-color: #742a46;
+  }
+}
+.signup-container {
+  max-width: 450px;
+  margin: 5% auto;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2.5rem;
+  border-radius: 12px;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+  text-align: center;
+}
+
+.signup-container h1 {
+  margin-bottom: 2rem;
+  color: #94ecec;
+  font-size: 1.8rem;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.signup-form label {
+  text-align: left;
+  font-weight: 500;
+}
+
+.signup-form input {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 1rem;
+}
+
+.signup-form input::placeholder {
+  color: #ccc;
+}
+
+.signup-form button {
+  padding: 0.8rem;
+  border: none;
+  background-color: #ff4081;
+  color: rgb(243, 237, 237);
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.signup-form button:hover {
+  background-color: #dfecec;
+}
+
+.login-link {
+  margin-top: 1rem;
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.login-link a {
+  color: #00ffff;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}

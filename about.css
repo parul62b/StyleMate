@@ -1,0 +1,119 @@
+/* Blink Animation */
+@keyframes blinkBackground {
+  0% {
+    background-color: #7a2948;
+  } /* Dark Raspberry & Green */
+  25% {
+    background-color: #17515d;
+  } /* Dark Teal & Pink */
+  50% {
+    background-color: #2a3b47;
+  } /* Dark Blue-Gray & Orange */
+  75% {
+    background-color: #607a3f;
+  } /* Dark Olive Green & Light Orange */
+  100% {
+    background-color: #742a46;
+  } /* Loop Back */
+}
+
+/* General Reset & Layout */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  animation: blinkBackground 25s infinite alternate;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+nav a.active,
+nav a:hover {
+  color: #2facea;
+}
+
+/* About Section */
+.about-wrapper {
+  padding: 3rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about-content,
+.mission-section,
+.values-section,
+.team-section,
+.contact-info {
+  background: rgba(21, 21, 21, 0.137);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-radius: 10px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 12px rgba(7, 7, 7, 0.451);
+}
+
+h1,
+h2 {
+  color: #00ffff;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+.team-members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.team-member {
+  text-align: center;
+  max-width: 200px;
+}
+
+.team-member img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.1);
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.9rem;
+  background: rgba(0, 0, 0, 0.4);
+  margin-top: 2rem;
+  color: #bbb;
+}
